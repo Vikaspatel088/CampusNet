@@ -2,7 +2,16 @@
 
 A light-first campus network planning and teaching application for designing network topologies, managing department VLANs, calculating IPv4 subnets, and exploring modeled connectivity.
 
+![License](https://img.shields.io/badge/license-ISC-365FAD)
+![React](https://img.shields.io/badge/React-19-438C83)
+![TypeScript](https://img.shields.io/badge/TypeScript-7.0.2-24282D)
+![Build](https://img.shields.io/badge/build-Vite-646CFF)
+
 CampusNet ships with a VGU Main Campus example: **12 modeled devices, 11 links, and six department VLANs**. Its configuration and diagnostics run in the browser. It does not connect to campus hardware or transmit packets.
+
+<p>
+  <img src="docs/screenshots/01-overview.png" alt="CampusNet dashboard showing the VGU Main Campus modeled topology" width="100%">
+</p>
 
 ## Project overview
 
@@ -24,23 +33,56 @@ The project is a frontend demonstration, not a network monitoring or device-mana
 
 ## Screenshots
 
-The following captures show the running application at a 1440 x 900 desktop viewport.
+Captured from the running application using a consistent 16:10 desktop viewport.
 
-| Overview | Network topology |
-| --- | --- |
-| ![CampusNet overview](docs/screenshots/01-overview.png) | ![CampusNet network topology](docs/screenshots/02-network-topology.png) |
+### Topology and device configuration
 
-| VLAN management | IP addressing |
-| --- | --- |
-| ![CampusNet VLAN management](docs/screenshots/04-vlan-management.png) | ![CampusNet IP addressing](docs/screenshots/05-ip-addressing.png) |
+<table>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/02-network-topology.png" alt="CampusNet interactive network topology canvas" width="100%">
+      <strong>Interactive topology canvas</strong>
+    </td>
+    <td width="50%">
+      <img src="docs/screenshots/03-device-inspector.png" alt="CampusNet router device inspector" width="100%">
+      <strong>Device inspector and connection management</strong>
+    </td>
+  </tr>
+</table>
 
-| Connectivity lab | Network reports |
-| --- | --- |
-| ![CampusNet connectivity lab](docs/screenshots/06-connectivity-lab.png) | ![CampusNet network reports](docs/screenshots/07-network-reports.png) |
+### VLAN and IP addressing
 
-| Settings | Device inspector |
-| --- | --- |
-| ![CampusNet settings](docs/screenshots/08-settings.png) | ![CampusNet device inspector](docs/screenshots/03-device-inspector.png) |
+<table>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/04-vlan-management.png" alt="CampusNet VLAN management table" width="100%">
+      <strong>Department VLAN management</strong>
+    </td>
+    <td width="50%">
+      <img src="docs/screenshots/05-ip-addressing.png" alt="CampusNet IPv4 subnet calculator" width="100%">
+      <strong>IPv4 subnet calculator and allocation</strong>
+    </td>
+  </tr>
+</table>
+
+### Diagnostics and reporting
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/06-connectivity-lab.png" alt="CampusNet modeled connectivity lab" width="100%">
+      <strong>Modeled connectivity diagnostics</strong>
+    </td>
+    <td width="50%">
+      <img src="docs/screenshots/07-network-reports.png" alt="CampusNet network reports workspace" width="100%">
+      <strong>Inventory and network reports</strong>
+    </td>
+  </tr>
+</table>
+
+<p>
+  <img src="docs/screenshots/08-settings.png" alt="CampusNet local workspace settings" width="100%">
+</p>
 
 The default VLAN plan is:
 
